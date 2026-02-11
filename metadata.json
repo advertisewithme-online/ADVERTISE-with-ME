@@ -1,0 +1,8 @@
+{
+  "name": "PranaFlow Yoga Training",
+  "description": "A premium, serene one-page website for a yoga teacher training school, featuring interactive course details, instructor profiles, and an AI-powered spiritual flow assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
